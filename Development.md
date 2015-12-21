@@ -7,4 +7,4 @@
 
 3 - Finally, it is only necessary to follow the instructions in the figure below.
 
-[[Images/Wiki/Chronus Installation.jpg]]
+![](https://github.com/Felipe-UnB/Chronus/blob/Software/Images/Wiki/Chronus%20Installation.jpg)
