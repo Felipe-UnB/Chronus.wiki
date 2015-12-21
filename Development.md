@@ -6,4 +6,4 @@
 [Enable or disable macros in Office documents](https://support.office.com/en-gb/article/Enable-or-disable-macros-in-Office-documents-7b4fdd2e-174f-47e2-9611-9efe4f860b12)
 
 3 - Finally, it is only necessary to follow the instructions in the figure below.
-![Images/Wiki/Chronus Installation.jpg]()
+[[Images/Wiki/Chronus Installation.jpg]]
