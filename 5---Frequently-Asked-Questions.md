@@ -1,2 +1,2 @@
 1. __Should I use the GJ1 - Lab Crystal or the GJ1 - Jackson 2004?__
-The first data is the result of analyses conducted in the GJ1 crystal analyzed at the Geochronology Laboratory of the University of Brasília (UnB). On the other hand, GJ1 - Jackson 2004 is the data for GJ1 as indicated by Jackson et al, 2004.
+The first data is the result of analyses conducted in the GJ1 crystal analyzed at the Geochronology Laboratory of the University of Brasília (UnB). On the other hand, GJ1 - Jackson 2004 is the data for GJ1 as indicated by Jackson et al, 2004. Check the description of these data in the _Options -> External Standard_ menu.
