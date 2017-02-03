@@ -12,3 +12,5 @@ Chronus was developed in Microsoft Excel 2010, but tests indicate that it is als
 4 - Finally, take the latest version of Chronus ([Releases page](https://github.com/Felipe-UnB/Chronus/releases)) and then it is only necessary to follow the instructions in the figure below.
 
 ![](https://github.com/Felipe-UnB/Chronus/blob/Software/Images/Wiki/Chronus%20Installation.jpg)
+
+Tip: Put Isoplot and Chronus in the same folder and then add a this folder as a trusted location. Some Chronus' users reported problems to install it which were solver after doing this.
