@@ -7,8 +7,8 @@ The first data is the result of analyses conducted in the GJ1 crystal analyzed a
 3. __Which papers should I read to understand U-Pb and Chronus?__
 About U-Pb, It's hard to say, there a lot of good papers describing the method, but I will suggest a list:
 
-	1. Buhn, B. et al. High spatial resolution analysis of Pb and U isotopes for geochronology by LA-ICP-MS. 2009
-	1. Schoene B, 2013, U-Th-Pb Geochronology, In Holland, H.D. and Turekian, K.K., Treatise on Geochemistry 2nd edition, vol. 4,  p 341-378. Oxford Elsevier
+	1. **Buhn, B. et al. High spatial resolution analysis of Pb and U isotopes for geochronology by LA-ICP-MS. 2009**
+	1. **Schoene B, 2013, U-Th-Pb Geochronology, In Holland, H.D. and Turekian, K.K., Treatise on Geochemistry 2nd edition, vol. 4,  p 341-378. Oxford Elsevier**
 
 	1. Albarede. Precise and accurate isotopic measurements using multiple-collector ICPMS
 	1. Andersen, T. Correction of common lead in U-Pb analyses that do not report 204Pb. 2002 
