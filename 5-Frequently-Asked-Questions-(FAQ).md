@@ -27,6 +27,7 @@ About U-Pb, It's hard to say, there a lot of good papers describing the method, 
 	1  Jackson, S. E. et al. The application of laser ablation-inductively coupled plasma-mass spectrometry to in situ U–Pb zircon geochronology. 2004
 
 Chronus was developed during my master and there some abstracts describing it or related topics:
+	
 	1. Oliveira et al. PAD zircon. SSAGI, 2014
 	1. Oliveira F. V. et al. Automation of LA-MC-ICPMS U-Pb data entry in in-house Excel spreedsheat using Visual Basic for Application (VBA). SSAGI, 2014
 	1. Oliveira. Chronus - Um novo suplemento para a  redução de dados U-Pb obtidos por LA- MC-ICPMS. Universidade de Brasília. 2015
