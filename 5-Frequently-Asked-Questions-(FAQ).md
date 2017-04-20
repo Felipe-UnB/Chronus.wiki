@@ -5,7 +5,7 @@ Chronus does not calculate the concentrations of U and Th, and the ratios and un
 The first data is the result of analyses conducted in the GJ1 crystal analyzed at the Geochronology Laboratory of the University of Brasília (UnB). On the other hand, GJ1 - Jackson 2004 is the data for GJ1 as indicated by Jackson et al, 2004. Check the description of these data in the _Options -> External Standard_ menu.
 
 3. __Which papers should I read to understand U-Pb and Chronus?__
-About U-Pb, It's hard to say, there a lot of good papers describing the method, but I will suggest a list:
+__About U-Pb, It's hard to say, there a lot of good papers describing the method, but I will suggest a list:
 
 	1. **Buhn, B. et al. High spatial resolution analysis of Pb and U isotopes for geochronology by LA-ICP-MS. 2009**
 	1. **Schoene B, 2013, U-Th-Pb Geochronology, In Holland, H.D. and Turekian, K.K., Treatise on Geochemistry 2nd edition, vol. 4,  p 341-378. Oxford Elsevier**
@@ -26,10 +26,10 @@ About U-Pb, It's hard to say, there a lot of good papers describing the method, 
 	1. Wiedenbeck, M. Allè, P. Three natural zircon standards for U-Th-Pb, Lu-Hf trace element and REE analyses. 1995
 	1  Jackson, S. E. et al. The application of laser ablation-inductively coupled plasma-mass spectrometry to in situ U–Pb zircon geochronology. 2004
 
-Chronus was developed during my master and there some abstracts describing it or related topics
+__Chronus was developed during my master and there some abstracts describing it or related topics
 	
-1. Oliveira et al. PAD zircon. SSAGI, 2014
-1. Oliveira F. V. et al. Automation of LA-MC-ICPMS U-Pb data entry in in-house Excel spreedsheat using Visual Basic for Application (VBA). SSAGI, 2014
-1. Oliveira. Chronus - Um novo suplemento para a  redução de dados U-Pb obtidos por LA- MC-ICPMS. Universidade de Brasília. 2015
+	1. Oliveira et al. PAD zircon. SSAGI, 2014
+	1. Oliveira F. V. et al. Automation of LA-MC-ICPMS U-Pb data entry in in-house Excel spreedsheat using Visual Basic for Application (VBA). SSAGI, 2014
+	1. Oliveira. Chronus - Um novo suplemento para a  redução de dados U-Pb obtidos por LA- MC-ICPMS. Universidade de Brasília. 2015
 
 **Send your questions using the issues tool (https://github.com/Felipe-UnB/Chronus/issues). You might help someone else who also has the same question.**
