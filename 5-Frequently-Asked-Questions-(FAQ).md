@@ -28,8 +28,8 @@ About U-Pb, It's hard to say, there a lot of good papers describing the method, 
 
 Chronus was developed during my master and there some abstracts describing it or related topics
 	
-	1. Oliveira et al. PAD zircon. SSAGI, 2014
-	1. Oliveira F. V. et al. Automation of LA-MC-ICPMS U-Pb data entry in in-house Excel spreedsheat using Visual Basic for Application (VBA). SSAGI, 2014
-	1. Oliveira. Chronus - Um novo suplemento para a  redução de dados U-Pb obtidos por LA- MC-ICPMS. Universidade de Brasília. 2015
+1. Oliveira et al. PAD zircon. SSAGI, 2014
+1. Oliveira F. V. et al. Automation of LA-MC-ICPMS U-Pb data entry in in-house Excel spreedsheat using Visual Basic for Application (VBA). SSAGI, 2014
+1. Oliveira. Chronus - Um novo suplemento para a  redução de dados U-Pb obtidos por LA- MC-ICPMS. Universidade de Brasília. 2015
 
 **Send your questions using the issues tool (https://github.com/Felipe-UnB/Chronus/issues). You might help someone else who also has the same question.**
