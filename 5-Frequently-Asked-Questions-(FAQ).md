@@ -4,7 +4,7 @@ Chronus does not calculate the concentrations of U and Th, and the ratios and un
 2. __Should I use the GJ1 - Lab Crystal or the GJ1 - Jackson 2004?__
 The first data is the result of analyses conducted in the GJ1 crystal analyzed at the Geochronology Laboratory of the University of Brasília (UnB). On the other hand, GJ1 - Jackson 2004 is the data for GJ1 as indicated by Jackson et al, 2004. Check the description of these data in the _Options -> External Standard_ menu.
 
-3. Which papers should I read to understand U-Pb and Chronus?
+3. __Which papers should I read to understand U-Pb and Chronus?__
 About U-Pb, It's hard to say, there a lot of good papers describing the method, but I will suggest a list:
     3.1 **Buhn, B. et al. High spatial resolution analysis of Pb and U isotopes for geochronology by LA-ICP-MS. 2009**
     3.2 **Schoene B, 2013, U-Th-Pb Geochronology, In Holland, H.D. and Turekian, K.K., Treatise on Geochemistry 2nd edition, vol. 4,  p 341-378. Oxford Elsevier**
