@@ -6,26 +6,26 @@ The first data is the result of analyses conducted in the GJ1 crystal analyzed a
 
 3. __Which papers should I read to understand U-Pb and Chronus?__
 About U-Pb, It's hard to say, there a lot of good papers describing the method, but I will suggest a list:
-    3.1 **Buhn, B. et al. High spatial resolution analysis of Pb and U isotopes for geochronology by LA-ICP-MS. 2009**
-    3.2 **Schoene B, 2013, U-Th-Pb Geochronology, In Holland, H.D. and Turekian, K.K., Treatise on Geochemistry 2nd edition, vol. 4,  p 341-378. Oxford Elsevier**
-    3.4 91500 - Wiedenbeck, M. Allè, P. Three natural zircon standards for U-Th-Pb, Lu-Hf trace element and REE analyses. 1995
-    3.5 Albarede. Precise and accurate isotopic measurements using multiple-collector ICPMS
-    3.6 Andersen, T. Correction of common lead in U-Pb analyses that do not report 204Pb. 2002
-    3.7 GJ Jackson, S. E. et al. The application of laser ablation-inductively coupled plasma-mass spectrometry to in situ U–Pb zircon geochronology. 2004
-    3.8 Hanchar _ Hoskin. Zircon. Reviews in mineralogy and geochemistry. Volume 53, 2003
-    3.9 Hortswood, M. S. A.  Common-Pb corrected in situ U–Pb accessory mineral geochronology by LA-MC-ICP-MS. 2003
-    3.10 Kosler, J. et al. U-Pb dating of fetrital zircons for sediment provenance studies - ICPMS vs SIMS. 2002
-    3.11 Ludwig, K. R. Isoplot 3.75-4.15 manual. 2012
-    3.12 Oliveira et al. PAD zircon. SSAGI, 2014
-    3.13 Oliveira F. V. et al. Automation of LA-MC-ICPMS U-Pb data entry in in-house Excel spreedsheat using Visual Basic for Application (VBA). SSAGI, 2014
-    3.14 Oliveira. Chronus - Um novo suplemento para a  redução de dados U-Pb obtidos por LA- MC-ICPMS. 2015
-    3.15 Vermeesch and Garzanti. An R package for statistical provenance analysis. 2016
-    3.16 Vermeesch and Garzanti. Making geological sense of Big Data in sedimentary provenance analysis. 2015
-    3.17 Vermeesch, P. How many grains are need for a provenance study. 2004
-    3.18 Vermeesch, P. How to use the Provenance package
-    3.19 Vermeesch, P. Multi-sample comparison of detrital age distributions. 2013
-    3.20 Vermeesch, P. On the visualisation of detrital age distributions. 2012
-    3.21 Vermeesch, P. Provenance package documentation (R language). 2016
+    1. **Buhn, B. et al. High spatial resolution analysis of Pb and U isotopes for geochronology by LA-ICP-MS. 2009**
+    1. **Schoene B, 2013, U-Th-Pb Geochronology, In Holland, H.D. and Turekian, K.K., Treatise on Geochemistry 2nd edition, vol. 4,  p 341-378. Oxford Elsevier**
+1.     91500 - Wiedenbeck, M. Allè, P. Three natural zircon standards for U-Th-Pb, Lu-Hf trace element and REE analyses. 1995
+1.     Albarede. Precise and accurate isotopic measurements using multiple-collector ICPMS
+1.     Andersen, T. Correction of common lead in U-Pb analyses that do not report 204Pb. 2002
+1.     GJ Jackson, S. E. et al. The application of laser ablation-inductively coupled plasma-mass spectrometry to in situ U–Pb zircon geochronology. 2004
+1.     Hanchar _ Hoskin. Zircon. Reviews in mineralogy and geochemistry. Volume 53, 2003
+1.     Hortswood, M. S. A.  Common-Pb corrected in situ U–Pb accessory mineral geochronology by LA-MC-ICP-MS. 2003
+1.     Kosler, J. et al. U-Pb dating of fetrital zircons for sediment provenance studies - ICPMS vs SIMS. 2002
+1.     Ludwig, K. R. Isoplot 3.75-4.15 manual. 2012
+1.     Oliveira et al. PAD zircon. SSAGI, 2014
+1.     Oliveira F. V. et al. Automation of LA-MC-ICPMS U-Pb data entry in in-house Excel spreedsheat using Visual Basic for Application (VBA). SSAGI, 2014
+1.     Oliveira. Chronus - Um novo suplemento para a  redução de dados U-Pb obtidos por LA- MC-ICPMS. 2015
+1.     Vermeesch and Garzanti. An R package for statistical provenance analysis. 2016
+1.     Vermeesch and Garzanti. Making geological sense of Big Data in sedimentary provenance analysis. 2015
+1.     Vermeesch, P. How many grains are need for a provenance study. 2004
+1.     Vermeesch, P. How to use the Provenance package
+1.     Vermeesch, P. Multi-sample comparison of detrital age distributions. 2013
+1.     Vermeesch, P. On the visualisation of detrital age distributions. 2012
+1.     Vermeesch, P. Provenance package documentation (R language). 2016
 
 
 **Send your questions using the issues tool (https://github.com/Felipe-UnB/Chronus/issues). You might help someone else who also has the same question.**
