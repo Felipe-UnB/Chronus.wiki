@@ -42,13 +42,15 @@ As we standard, we reject samples with:
 	* Rho < 0.5
 	* 206*(%) > 3 % (common Pb estimated with the Stacey & Kramers, 1975, model)
 
-**These criteria is not an official standard, each laboratory adopt different creteria, so you can set it as you want.** 
+**You can use the *Filter Data* tool, available in Chronus toolbar, to accomplish this task.**
+
+**These criteria is not an official standard, each laboratory adopt different criteria, so you can set it as you want.** 
 
 * When we want to evaluate the distribution of the ages (e.g. using the probability density diagram), we also apply filters of discordance:
 	* For grains with 68 ages > 1 Ga, 68 / 76 must be >= -10 and <= 10
 	* For grains with 68 ages < 1 Ga, 68 / 76 must be >= -10 and <= 10
 
-**Discordance calculated as (1-(68 age / 76 age))*100**
+**Discordance calculated as (1-(68 age / 76 age)) X 100**
 
 
 **Send your questions using the issues tool (https://github.com/Felipe-UnB/Chronus/issues). You might help someone else who also has the same question.**
