@@ -4,7 +4,10 @@ Chronus does not calculate the concentrations of U and Th, and the ratios and un
 2. __Should I use the GJ1 - Lab Crystal or the GJ1 - Jackson 2004?__
 The first data is the result of analyses conducted in the GJ1 crystal analyzed at the Geochronology Laboratory of the University of Brasília (UnB). On the other hand, GJ1 - Jackson 2004 is the data for GJ1 as indicated by Jackson et al, 2004. Check the description of these data in the _Options -> External Standard_ menu.
 
-3. __Which papers should I read to understand U-Pb and Chronus?__
+3. __About the cycles of each sample, should I run the **standard deviation test** before or after checking each sample?__
+As a suggestion, running this test before checking each sample is better because the outliers tend to be removed automatically. If you run it after manually removing cycles, the effect can be an unnecessary removal of data. 
+
+4. __Which papers should I read to understand U-Pb and Chronus?__
 _About U-Pb, It's hard to say, there a lot of good papers describing the method, but I will suggest a list:_
 
 	1. **Buhn, B. et al. High spatial resolution analysis of Pb and U isotopes for geochronology by LA-ICP-MS. 2009**
@@ -31,5 +34,21 @@ _Chronus was developed during my master and there are some abstracts describing 
 * Oliveira et al. PAD zircon. SSAGI, 2014
 * Oliveira F. V. et al. Automation of LA-MC-ICPMS U-Pb data entry in in-house Excel spreedsheat using Visual Basic for Application (VBA). SSAGI, 2014
 * Oliveira. Chronus - Um novo suplemento para a  redução de dados U-Pb obtidos por LA- MC-ICPMS. Universidade de Brasília. 2015
+
+## About the data reduction (not exactly Chronus)
+1. __What are the criteria to accept or reject data after calculating with Chronus?__
+As we standard, we reject samples with: 
+	* 7/5 (1 sigma) uncertainties > 5%
+	* Rho < 0.5
+	* 206*(%) > 3 % (common Pb estimated with the Stacey & Kramers, 1975, model)
+
+**These criteria is not an official standard, each laboratory adopt different creteria, so you can set it as you want.** 
+
+* When we want to evaluate the distribution of the ages (e.g. using the probability density diagram), we also apply filters of discordance:
+	* For grains with 68 ages > 1 Ga, 68 / 76 must be >= -10 and <= 10
+	* For grains with 68 ages < 1 Ga, 68 / 76 must be >= -10 and <= 10
+
+**Discordance calculated as (1-(68 age / 76 age))*100**
+
 
 **Send your questions using the issues tool (https://github.com/Felipe-UnB/Chronus/issues). You might help someone else who also has the same question.**
