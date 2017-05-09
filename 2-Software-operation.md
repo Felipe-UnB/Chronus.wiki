@@ -52,4 +52,4 @@ These sheets basically store the results for each of the data reduction steps.
 
 
 ## Tutorials
-For further information, please check Chronus tutorials on https://goo.gl/CBzUUj.
+For further information, please check Chronus tutorials on https://goo.gl/zrFB6i.
