@@ -49,3 +49,7 @@ These sheets basically store the results for each of the data reduction steps.
 1. Click on the “Yes” button.
 1. A window with many boxes will appear, all of them will be selected. 
 1. Click “Run”
+
+
+## Tutorials
+For further information, please check Chronus tutorials on https://goo.gl/CBzUUj.
