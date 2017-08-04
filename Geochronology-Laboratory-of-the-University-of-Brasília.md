@@ -1,0 +1,3 @@
+Chronus is currently used to reduce the U-Pb data of the **Geochronology Laboratory of the University of Brasília**. As standards are analyzed daily in order to guarantee the quality of the results, it is necessary to make these results public. Each person or company whose samples were analyzed at Brasília should check out the link below and download the results of the same day of your samples.
+
+Have any questions? Please, send a e-mail to geochronos.neptune@gmail.com
