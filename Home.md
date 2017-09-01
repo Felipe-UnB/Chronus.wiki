@@ -4,6 +4,8 @@ Chronus is an application for U-Pb data reduction. It was designed based on the 
 
 For more information, please download [this](http://repositorio.unb.br/handle/10482/19559) master's dissertation.
 
+Already a user? Do you have any questions, comments, suggestions or want to report a bug? Visit https://github.com/Felipe-UnB/Chronus/issues
+
 ## Author
 [Felipe Valença](https://www.researchgate.net/profile/Felipe_Oliveira5)
 
